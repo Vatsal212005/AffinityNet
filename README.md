@@ -254,12 +254,6 @@ plt.tight_layout(); plt.show()
 
 ---
 
-## 🔒 License
-
-MIT — see `LICENSE`.
-
----
-
 ## 🙌 Acknowledgements
 
 This project uses open-source tooling from the Python, RDKit, scikit-learn, and XGBoost communities.
