@@ -1,0 +1,42 @@
+# Ignore data directories
+data/
+data_raw/
+data_processed/
+
+# Python build/cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.env
+.venv
+venv/
+env/
+genesis/
+*.env
+
+# IDE and OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model checkpoints & artifacts
+models/
+*.pkl
+*.npy
+*.npz
+*.csv
+*.json
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
